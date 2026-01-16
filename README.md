@@ -1,45 +1,51 @@
-# 🎓 Serverless Student Management System - Frontend
+![AWS](https://img.shields.io/badge/AWS-Serverless-orange?logo=amazonaws&logoColor=white)
+![React](https://img.shields.io/badge/React-19-blue?logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-Strict-blue?logo=typescript)
+
+# Serverless Student Management System - Frontend
 
 Modern Learning Management System built with React Router and AWS Serverless.
 
-## 🌐 Live Demo
+## Live Demo
 
-**Website**: [https://serverlessstudent.cloud](https://serverlessstudent.cloud)
+**Website**: https://serverlessstudent.cloud
 
-## 🛠 Tech Stack
+> _(Note: This domain was previously active for demonstration purposes but is currently offline.)_
 
-| Category | Technologies |
-|----------|-------------|
+## Tech Stack
+
+| Category  | Technologies                         |
+| --------- | ------------------------------------ |
 | Framework | React 19, React Router 7, TypeScript |
-| Styling | TailwindCSS 4 |
-| State | Zustand |
-| HTTP | Axios |
-| Build | React Router CLI + Vite |
+| Styling   | TailwindCSS 4                        |
+| State     | Zustand                              |
+| HTTP      | Axios                                |
+| Build     | React Router CLI + Vite              |
 
-## ☁️ AWS Services
+## AWS Services
 
-| Service | Purpose |
-|---------|---------|
-| Amplify | Hosting & CI/CD |
-| Cognito | Authentication |
-| Route 53 | DNS Management |
-| CloudFront + WAF | CDN & Security |
-| ACM | SSL/TLS Certificates |
-| API Gateway | REST API |
-| CloudWatch | Monitoring |
+| Service          | Purpose              |
+| ---------------- | -------------------- |
+| Amplify          | Hosting & CI/CD      |
+| Cognito          | Authentication       |
+| Route 53         | DNS Management       |
+| CloudFront + WAF | CDN & Security       |
+| ACM              | SSL/TLS Certificates |
+| API Gateway      | REST API             |
+| CloudWatch       | Monitoring           |
 
-## 🎯 Features
+## Features
 
-- 🔐 AWS Cognito Authentication with auto token refresh
-- 👥 Role-based Access Control (Admin, Lecturer, Student)
-- 📚 Course & Class Management (CRUD)
-- 📝 Assignment Management with Grading
-- 🔔 Notifications
-- 📁 File Upload/Download (S3)
-- 📊 Analytics & Rankings *(in development)*
-- � RealS-time Chat *(in development)*
+- AWS Cognito Authentication with auto token refresh
+- Role-based Access Control (Admin, Lecturer, Student)
+- Course & Class Management (CRUD)
+- Assignment Management with Grading
+- Notifications
+- File Upload/Download (S3)
+- Analytics & Rankings _(in development)_
+- Real-time Chat _(in development)_
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 app/
@@ -70,9 +76,10 @@ app/
 └── routes.ts             # Route definitions
 ```
 
-## � Gettting Started
+## Getting Started
 
 ### Prerequisites
+
 - Node.js 18+
 - AWS Account with Cognito configured
 
@@ -94,7 +101,7 @@ npm run dev
 
 See [.env.example](.env.example) for all required environment variables.
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 React App → Amplify → Cognito → API Gateway → Lambda → DynamoDB/S3
@@ -104,15 +111,15 @@ React App → Amplify → Cognito → API Gateway → Lambda → DynamoDB/S3
                     Route 53 (DNS)
 ```
 
-## 📜 Scripts
+## Scripts
 
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | Start dev server (localhost:3000) |
-| `npm run build` | Production build |
-| `npm run start` | Start production server |
+| Command         | Description                       |
+| --------------- | --------------------------------- |
+| `npm run dev`   | Start dev server (localhost:3000) |
+| `npm run build` | Production build                  |
+| `npm run start` | Start production server           |
 
-## 🚀 Deployment
+## Deployment
 
 Project is deployed via AWS Amplify with automatic CI/CD from Git repository.
 
@@ -136,7 +143,7 @@ frontend:
       - node_modules/**/*
 ```
 
-## 🔐 Security
+## Security
 
 - Environment variables for all credentials
 - Automatic token refresh
@@ -144,12 +151,14 @@ frontend:
 - CloudFront + WAF protection
 - HTTPS only
 
-## 📚 References
+## References
 
 - [AWS Amplify Docs](https://docs.amplify.aws/)
 - [AWS Cognito](https://docs.aws.amazon.com/cognito/)
 - [React Router](https://reactrouter.com/)
 
-## 📄 License
+## License
 
 MIT License
+
+> This project was developed for academic and learning purposes, focusing on AWS serverless architecture and modern frontend practices.
